@@ -1,0 +1,5 @@
+1,Dayana,1,Leche,10,25,Efectivo
+2,Dayana,15,Arroz,2,4,Tarjeta
+3,Dayana,18,Papas,4,4.4,Efectivo
+4,Dayana,3,Queso,4,20,Tarjeta
+5,Dayana,13,Azúcar,1,1.2,Efectivo
